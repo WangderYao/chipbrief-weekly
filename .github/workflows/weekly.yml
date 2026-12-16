@@ -22,8 +22,8 @@ jobs:
       - run: pip install beautifulsoup4==4.13.4
       - name: Collect industry news and write trilingual summaries
         run: |
-          docker run -d --name editorial -p 127.0.0.1:11434:11434 ollama/ollama:0.12.3
-          curl --retry 8 --retry-connrefused -fsS http://127.0.0.1:11434/
+          docker run -d --name editorial -p 127.0.0.1:11434:11434 ollama/ollama@sha256:c622a7adec67cf5bd7fe1802b7e26aa583a955a54e91d132889301f50c3e0bd0
+          curl --retry 8 --retry-delay 3 --retry-all-errors -fsS http://127.0.0.1:11434/
           docker exec editorial ollama pull qwen2.5:3b > /tmp/model.log 2>&1 || (tail -c 500 /tmp/model.log; exit 1)
           python3 -u weekly.py
           node check.cjs
