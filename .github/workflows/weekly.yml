@@ -16,16 +16,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - run: pip install beautifulsoup4==4.13.4
-      - name: Collect industry news and write trilingual summaries
+      - name: Start the local inference server
         run: |
           docker run -d --name editorial -p 127.0.0.1:11434:11434 ollama/ollama@sha256:c622a7adec67cf5bd7fe1802b7e26aa583a955a54e91d132889301f50c3e0bd0
           curl --retry 8 --retry-delay 3 --retry-all-errors -fsS http://127.0.0.1:11434/
+      - name: Load the multilingual model
+        timeout-minutes: 7
+        run: |
           docker exec editorial ollama pull qwen2.5:3b > /tmp/model.log 2>&1 || (tail -c 500 /tmp/model.log; exit 1)
-          python3 -u weekly.py
+      - name: Read and filter sources
+        run: python3 -u weekly.py collect
+      - name: Generate and validate summaries
+        run: |
+          python3 -u weekly.py write
           node check.cjs
       - uses: actions/upload-artifact@v4
         with:
@@ -40,7 +47,7 @@ jobs:
       pages: write
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - uses: actions/download-artifact@v4
         with:
           name: edition
