@@ -1,0 +1,170 @@
+[
+  {
+    "id": "vw-lambda",
+    "date": "2026-12-11",
+    "cat": 1,
+    "source": "Volkswagen Group",
+    "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911",
+    "copy": [
+      [
+        "大众计划联合开发 Lambda 51° 车规芯片系列",
+        "大众集团计划与多家技术伙伴共同设计系统级芯片，为下一代软件定义汽车提供统一的计算平台。",
+        "大众把这一系列命名为 Lambda 51°。设计将从集团旗下车型的平台需求出发，让芯片规格与整车电子架构、软件开发同步推进。",
+        "大众此前已与 Rivian 合作开发汽车架构和软件，并与地平线通过 CARIZON 推进中国市场的自动驾驶项目。本次公告披露了新的芯片规划，具体上车时间仍待确认。"
+      ],
+      [
+        "Volkswagen plans Lambda 51° automotive chips",
+        "Volkswagen intends to design a family of systems-on-chip with several technology partners for its next generation of software-defined vehicles.",
+        "The group plans to start with the requirements of its own vehicle platforms. That would let engineers coordinate chip specifications with vehicle electronics and software development.",
+        "The group cites earlier work with Rivian on architecture and software and with Horizon Robotics through CARIZON in China. The announcement outlines a development plan. Vehicle launch dates remain open."
+      ],
+      [
+        "Volkswagen plant eigene Chipfamilie Lambda 51°",
+        "Volkswagen will gemeinsam mit mehreren Technologiepartnern Systemchips für die nächste Generation softwaredefinierter Fahrzeuge entwickeln.",
+        "Die Anforderungen der Fahrzeugplattformen des Konzerns sollen den Entwurf bestimmen. So lassen sich die Chips frühzeitig auf die Elektronik und die Software der Fahrzeuge abstimmen.",
+        "Volkswagen verweist auf die Arbeit mit Rivian an Architektur und Software sowie auf CARIZON mit Horizon Robotics in China. Wann die neuen Chips in Serienfahrzeuge kommen, bleibt offen."
+      ]
+    ],
+    "art": 0
+  },
+  {
+    "id": "cumi-sic",
+    "date": "2026-12-10",
+    "cat": 2,
+    "source": "Infineon",
+    "url": "https://www.infineon.com/press-release/2026/infpr202612-040",
+    "copy": [
+      [
+        "英飞凌与 CUMI 合作，拟在印度建设碳化硅衬底工厂",
+        "项目计划投资约 1.41 亿美元。CUMI 将负责建设和运营，英飞凌将提供晶体生长技术并成为主要客户之一。",
+        "双方选择从衬底切入。衬底是制造碳化硅功率器件的基础材料，相关器件应用于电动汽车、快充站和电力设施。英飞凌还将引入其 Cold Split 晶片分离技术。",
+        "CUMI 正向印度半导体计划 ISM 2.0 申请资金支持。公告中的金额是拟投资额，项目获批情况和实际产能仍需跟踪。"
+      ],
+      [
+        "Infineon and CUMI plan a SiC substrate plant in India",
+        "The proposed investment is about $141 million. CUMI would build and operate the facility, with Infineon contributing crystal growth expertise as a key customer.",
+        "The plant would supply substrates to power semiconductor manufacturers serving markets such as electric vehicles, fast charging and grid infrastructure. Infineon also plans to contribute its Cold Split wafer separation technology.",
+        "CUMI is seeking funding under India’s ISM 2.0 program. The announced investment is an estimate. Funding approval and actual output remain open."
+      ],
+      [
+        "Infineon und CUMI planen SiC-Substratwerk in Indien",
+        "CUMI soll das Werk bauen und betreiben. Geplant sind rund 141 Millionen US-Dollar. Infineon wird wichtiger Kunde und bringt Wissen zur Kristallzucht ein.",
+        "Das Werk soll Substrate für Leistungshalbleiter liefern, etwa für Elektroautos, Schnellladesäulen und Stromnetze. Infineon steuert auch sein Cold-Split-Verfahren zur Wafertrennung bei.",
+        "CUMI beantragt Förderung im indischen Programm ISM 2.0. Die Summe bezeichnet die geplante Investition. Bewilligung und tatsächliche Produktionsmenge stehen noch aus."
+      ]
+    ],
+    "art": 1
+  },
+  {
+    "id": "ha1210",
+    "date": "2026-12-10",
+    "cat": 3,
+    "source": "Silicon Semiconductor",
+    "url": "https://siliconsemiconductor.net/article/126103/Advantest_introduces_die-level_prober_for_AI_chiplet_testing",
+    "copy": [
+      [
+        "爱德万测试推出 HA1210，将高功率测试提前至封装前",
+        "新设备可与 V93000 系统配合，在芯粒堆叠之前逐颗测试切割后的裸片，帮助厂商更早发现缺陷。",
+        "在多裸片封装中，一颗失效芯粒就可能让其他高价值芯粒随之报废。HA1210 在晶圆切割后、封装组装前增加了一次筛选机会。",
+        "测试结果还可用于按性能分档和配对。对于尺寸较大、引脚密集的 AI 芯片，裸片翘曲和探针接触仍是量产测试需要处理的问题。"
+      ],
+      [
+        "Advantest brings high-power testing ahead of packaging",
+        "The HA1210 prober pairs with the V93000 system to test individual dies after dicing and before stacking.",
+        "A single faulty chiplet can put an entire multi-die package at risk. The new step lets manufacturers screen individual dies before committing other costly components to the same assembly.",
+        "Measurements can also inform grading and die matching. Large AI dies pose particular challenges because warpage and dense contacts make consistent probing difficult."
+      ],
+      [
+        "Advantest prüft einzelne Chips vor dem Packaging unter hoher Leistung",
+        "Der neue HA1210 arbeitet mit dem V93000 zusammen und testet vereinzelte Dies vor dem Stapeln.",
+        "Ein defektes Chiplet kann ein ganzes Modul unbrauchbar machen. Nach dem Sägen lassen sich fehlerhafte Dies aussortieren, bevor weitere teure Bausteine montiert werden.",
+        "Die Messwerte helfen auch, Dies nach Leistung zu sortieren und zu kombinieren. Bei großen KI-Chips erschweren Verformungen und viele eng benachbarte Kontakte die Prüfung."
+      ]
+    ],
+    "art": 2
+  },
+  {
+    "id": "micron-lpddr6",
+    "date": "2026-12-10",
+    "cat": 1,
+    "source": "Micron",
+    "url": "https://www.nasdaq.com/press-release/micron-first-ship-automotive-grade-lpddr6-accelerating-ai-intelligent-edge-2026-12-11",
+    "copy": [
+      [
+        "美光开始交付车规级 LPDDR6 内存样品",
+        "美光称，在可比配置下，新一代内存的带宽比 LPDDR5X 高约 80%，系统总带宽可超过 2 TB/s。",
+        "车载计算平台需要同时处理多个传感器的数据并运行 AI 模型。内存带宽决定了计算单元每秒能调取多少数据，因而会影响这些任务并行运行的效率。",
+        "本次交付的是供合作伙伴验证的样品。带宽数据来自美光的特定系统配置，不能直接换算成整车应用的性能增幅。"
+      ],
+      [
+        "Micron ships automotive LPDDR6 samples",
+        "Micron reports about 80% more bandwidth than comparable LPDDR5X configurations, with system bandwidth exceeding 2 TB/s.",
+        "Vehicle computers move data from several sensors while running AI models. Memory bandwidth limits how much data processors can access each second as those tasks run together.",
+        "Partners can now evaluate samples for future platforms. The figures describe Micron’s memory configuration and do not predict the speedup of a complete vehicle application."
+      ],
+      [
+        "Micron liefert erste LPDDR6-Muster für Fahrzeuge aus",
+        "Micron meldet rund 80 % mehr Bandbreite als bei einer vergleichbaren LPDDR5X-Konfiguration und über 2 TB/s im Gesamtsystem.",
+        "Fahrzeugrechner verarbeiten mehrere Sensordatenströme und führen zugleich KI-Modelle aus. Die Speicherbandbreite begrenzt die Datenmenge, die Prozessoren dabei pro Sekunde abrufen können.",
+        "Partner können die Muster für künftige Plattformen prüfen. Aus den Messwerten für Microns Speicheraufbau lässt sich kein direkter Leistungsgewinn für eine komplette Fahrzeuganwendung ableiten."
+      ]
+    ],
+    "art": 3
+  },
+  {
+    "id": "acir",
+    "date": "2026-11-12",
+    "cat": 3,
+    "source": "imec",
+    "url": "https://www.imec-int.com/en/press/asra-and-imec-release-joint-architectural-requirements-interoperable-automotive-chiplets",
+    "copy": [
+      [
+        "ASRA 与 imec 发布车用芯粒互操作要求",
+        "新文件 ACIR 为不同厂商的芯粒在同一封装中协同工作提出架构要求，涵盖启动顺序、电源管理和功能安全。",
+        "多家供应商的芯粒要组成一个系统，除了传输数据，还要约定谁先启动、出现故障时如何报告，以及各模块如何切换电源状态。",
+        "ACIR 补充了现有标准，方便团队提前核对这些系统行为。具体组合仍需要集成测试，才能验证其在车辆环境中的表现。"
+      ],
+      [
+        "ASRA and imec publish automotive chiplet requirements",
+        "ACIR sets architectural requirements for combining chiplets from different vendors, covering startup, power management and functional safety.",
+        "Chiplets must agree on more than how to exchange data. A system needs a startup order, a way to report faults and coordinated transitions between power states.",
+        "ACIR complements existing standards and helps teams check these assumptions early. Individual combinations still need integration tests under automotive conditions."
+      ],
+      [
+        "ASRA und imec legen Anforderungen für Automotive-Chiplets vor",
+        "ACIR beschreibt, wie Chiplets verschiedener Hersteller beim Start, beim Energiemanagement und bei der funktionalen Sicherheit zusammenarbeiten sollen.",
+        "Neben dem Datenaustausch müssen Entwickler klären, welcher Baustein zuerst startet, wie Fehler gemeldet werden und wie die Komponenten ihren Energiezustand wechseln.",
+        "ACIR ergänzt bestehende Standards und erleichtert den frühen Abgleich. Die konkrete Kombination muss weiterhin unter Fahrzeugbedingungen getestet werden."
+      ]
+    ],
+    "art": 4
+  },
+  {
+    "id": "nexperia-750",
+    "date": "2026-11-11",
+    "cat": 2,
+    "source": "Nexperia",
+    "url": "https://www.nexperia.com/about/news-events/press-releases/Nexperia-expands-SiC-portfolio-with-750-V-trench-MOSFETs-for-high-efficiency-power-conversion-applications",
+    "copy": [
+      [
+        "安世半导体推出 750 V 沟槽型碳化硅 MOSFET",
+        "该系列面向汽车和工业电能转换，首次将 TOLL 封装引入安世的碳化硅 MOSFET 产品线。",
+        "安世重点强调开关损耗和不同温度下导通电阻的稳定性。前者影响每次开关消耗的能量，后者关系到器件升温后的持续导通损耗。",
+        "新增封装让设计人员可以根据板面空间和散热条件选型。评估时还需结合实际工作温度、开关频率和冷却方案比较效率。"
+      ],
+      [
+        "Nexperia adds 750 V trench SiC MOSFETs",
+        "The automotive and industrial power conversion family introduces TOLL packaging to Nexperia’s SiC MOSFET lineup.",
+        "Nexperia highlights switching losses and stable on-resistance across temperatures. The former affects energy spent during transitions, while the latter influences conduction losses as the device heats up.",
+        "The extra package gives designers another option for board layout and cooling. Efficiency comparisons still depend on operating temperature, switching frequency and thermal design."
+      ],
+      [
+        "Nexperia erweitert sein Angebot um 750-V-SiC-Trench-MOSFETs",
+        "Mit der neuen Reihe für Fahrzeug- und Industrieanwendungen bietet Nexperia erstmals SiC-MOSFETs im TOLL-Gehäuse an.",
+        "Nexperia hebt geringe Schaltverluste und einen über die Temperatur stabilen Einschaltwiderstand hervor. Dieser beeinflusst die Leitverluste, wenn sich das Bauteil erwärmt.",
+        "Das zusätzliche Gehäuse bietet Spielraum bei Platinenlayout und Kühlung. Für einen Effizienzvergleich sind Betriebstemperatur, Schaltfrequenz und Kühlkonzept entscheidend."
+      ]
+    ],
+    "art": 5
+  }
+]
