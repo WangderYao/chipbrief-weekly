@@ -1,5 +1,33 @@
 [
   {
+    "url": "https://siliconsemiconductor.net/article/126178/MIPI_explores_new_standard_for_chiplet_connectivity",
+    "date": "2026-12-16",
+    "cat": 3,
+    "source": "Silicon Semiconductor",
+    "copy": [
+      [
+        "MIPI 发起小组探索裸片间连接标准",
+        "MIPI 联盟成立一个 BoF 小组，评估多裸片架构的标准化裸片间接口。",
+        "该小组将评估现有的 MIPI 规范或开发新的解决方案，以实现低功耗、超短距离连接。",
+        "该计划紧随成员调查，结果显示 58% 的成员支持在裸片间连接中引入新的 MIPI 解决方案。"
+      ],
+      [
+        "MIPI Launches Group to Explore Die-to-Die Connectivity Standards",
+        "MIPI Alliance forms a BoF group to assess standardized die-to-die interfaces for multi-die architectures.",
+        "The group will evaluate existing MIPI specs or develop new solutions for low-power, ultra-short-reach connectivity.",
+        "The initiative follows a member poll showing 58% support for new MIPI solutions in die-to-die connectivity."
+      ],
+      [
+        "MIPI startet Gruppe zur Erforschung von Standards für Die-to-Die-Verbindungen",
+        "MIPI Alliance gründet eine BoF-Gruppe, um standardisierte Die-to-Die-Schnittstellen für Multi-Die-Architekturen zu bewerten.",
+        "Die Gruppe wird bestehende MIPI-Spezifikationen bewerten oder neue Lösungen für energiesparende, ultra-kurzreichweite Verbindungen entwickeln.",
+        "Die Initiative folgt einer Mitgliederumfrage, die 58 % Unterstützung für neue MIPI-Lösungen in Die-to-Die-Verbindungen zeigte."
+      ]
+    ],
+    "art": 4,
+    "id": "news-687856f4ae444c"
+  },
+  {
     "url": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-x-fab-151226.shtml",
     "date": "2026-12-15",
     "cat": 2,
