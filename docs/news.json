@@ -6,22 +6,22 @@
     "source": "Semiconductor Today",
     "copy": [
       [
-        "Navitas、X-FAB 扩大SiC合作伙伴关系",
-        "Navitas半导体和X-FAB硅晶圆制造公司扩大了他们的合作关系，以提高美国的SiC生产，为AI基础设施提供支持。",
-        "X-FAB将在其德克萨斯设施中投资高达1亿美元用于Navitas的GeneSiC技术，到2030年增加产能。",
-        "Navitas和X-FAB旨在通过增强的美国制造能力满足日益增长的AI基础设施和高功率市场的需求。"
+        "Navitas 拟投资最高 1 亿美元，与 X-FAB 扩大美国碳化硅产能",
+        "Navitas 和 X-FAB 计划扩大得克萨斯州拉伯克工厂的碳化硅产能，面向 AI 基础设施和大功率应用。",
+        "Navitas 计划出资最多 1 亿美元，X-FAB 也将投入资金。双方计划到 2030 年显著增加 GeneSiC 高压和超高压器件的制造能力。",
+        "Navitas 将保留产品设计、工艺和测试等知识产权，由 X-FAB 提供晶圆代工。双方尚未披露新增产能的具体规模。"
       ],
       [
-        "Navitas, X-FAB Expand SiC Partnership",
-        "Navitas Semiconductor and X-FAB Silicon Foundries have expanded their partnership to boost US-based SiC manufacturing for AI infrastructure.",
-        "X-FAB will invest up to $100m in Navitas' GeneSiC technology at its Texas facility, increasing capacity by 2030.",
-        "Navitas and X-FAB aim to meet growing demand in AI infrastructure and high-power markets with enhanced US manufacturing capabilities."
+        "Navitas plans up to $100 million for US SiC expansion with X-FAB",
+        "Navitas and X-FAB plan to expand silicon carbide production in Lubbock, Texas, for AI infrastructure and high-power applications.",
+        "Navitas plans to invest up to $100 million alongside a separate investment by X-FAB. The partners aim to substantially increase capacity for high-voltage and ultra-high-voltage GeneSiC devices by 2030.",
+        "Navitas retains its design, process and test intellectual property. X-FAB provides foundry capacity. The companies did not specify the expected increase in wafer output."
       ],
       [
-        "Navitas und X-FAB erweitern ihre Partnerschaft für SiC-Partnerschaft",
-        "Navitas Semikonduktoren und X-FAB Silicon Foundries haben ihre Partnerschaft aufbauen, um die US-Basismodulierung für AI-Infrastruktur zu verstärken.",
-        "X-FAB wird bis zu 100 Millionen Dollar in Navitas' GeneSiC-Technologie investieren, die bei ihrem Texas-Lagerhallen-Investments steigt, um die Kapazität im Jahr 2030 zu erhöhen.",
-        "Navitas und X-FAB möchten mit verstärkten US-Basismodulierungsmöglichkeiten den wachsenden Bedarf in AI-Infrastruktur und Hochleistungsmärkte erfüllen."
+        "Navitas plant bis zu 100 Millionen US-Dollar für den SiC-Ausbau mit X-FAB",
+        "Navitas und X-FAB wollen in Lubbock, Texas, die Fertigung von Siliziumkarbid-Bauelementen für KI-Infrastruktur und andere Hochleistungsanwendungen ausbauen.",
+        "Navitas plant, bis zu 100 Millionen US-Dollar zu investieren. X-FAB beteiligt sich mit eigenen Mitteln. Bis 2030 soll die Fertigungskapazität für GeneSiC-Bauelemente im Hoch- und Höchstspannungsbereich deutlich steigen.",
+        "Navitas behält die Rechte an den Entwürfen sowie den Fertigungs- und Prüfverfahren. X-FAB übernimmt die Auftragsfertigung. Konkrete Zahlen zum künftigen Waferausstoß nannten die Partner nicht."
       ]
     ],
     "art": 1,
@@ -34,22 +34,22 @@
     "source": "Advanced Packaging News",
     "copy": [
       [
-        "UMC、硅盒合作开发AI封装解决方案",
-        "UMC和硅盒正在合作开发先进的芯粒封装解决方案。",
-        "他们展示了将面板级互连器与硅桥和深槽电容器技术集成，用于高密度应用。",
-        "该合作伙伴关系旨在解决下一代AI基础设施和HPC产品制造限制。"
+        "联电与 Silicon Box 展示面向 AI 芯片的面板级封装技术",
+        "联电与 Silicon Box 计划推动面板级封装商业化，用于 AI 基础设施及其他高性能芯粒产品。",
+        "双方已将 Silicon Box 的面板级重布线层（RDL）中介层平台与联电的硅桥和深沟槽电容技术集成在一起。",
+        "这项演示验证了两家公司的技术可以组合使用。后续商业化还需关注量产进度和客户导入情况。"
       ],
       [
-        "UMC, Silicon Box Partner on AI Packaging",
-        "UMC and Silicon Box are collaborating to develop advanced chiplet packaging solutions.",
-        "They demonstrated integration of panel-scale interposers with silicon bridge and deep trench capacitor technologies for high-density applications.",
-        "The partnership aims to address manufacturing constraints in next-gen AI infrastructure and HPC products."
+        "UMC and Silicon Box demonstrate panel-level packaging for AI chips",
+        "UMC and Silicon Box are working to commercialize panel-level packaging for AI infrastructure and other high-performance chiplet products.",
+        "The partners combined Silicon Box’s panel-scale redistribution layer interposer platform with UMC’s silicon bridges and deep trench capacitors.",
+        "The demonstration shows how these technologies can be integrated. Volume production and customer adoption are the next milestones to watch."
       ],
       [
-        "UMC und Silicon Box kooperieren an der Entwicklung avancierter Chiplet-Paketlösungen",
-        "UMC und Silicon Box kooperieren, um fortgeschrittene Chiplet-Paketlösungen zu entwickeln.",
-        "Sie haben integriert panel-skalare Interposer mit silikonbrücken- und tiefenfurchendes Kapazitätenstechnologien für hochleistende Anwendungen gezeigt.",
-        "Die Kooperation zielt darauf ab, die Herstellungsbeschränkungen in der nächsten Generation von AI-Infrastruktur und HPC-Fertigkeiten zu beheben."
+        "UMC und Silicon Box demonstrieren Panel-Level-Packaging für KI-Chips",
+        "UMC und Silicon Box wollen ein neues Packaging-Verfahren für KI-Infrastruktur und andere leistungsfähige Chiplet-Produkte zur Marktreife bringen.",
+        "Die Partner kombinierten die Interposer-Plattform von Silicon Box mit Umverdrahtungslagen auf Panel-Ebene mit Siliziumbrücken und tiefen Grabenkondensatoren von UMC.",
+        "Die Demonstration zeigt, dass sich die Technologien integrieren lassen. Für die Markteinführung sind nun die Serienfertigung und der Einsatz bei Kunden entscheidend."
       ]
     ],
     "art": 4,
