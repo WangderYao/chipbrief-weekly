@@ -27,7 +27,7 @@ jobs:
       - name: Load the multilingual model
         timeout-minutes: 7
         run: |
-          docker exec editorial ollama pull qwen2.5:3b > /tmp/model.log 2>&1 || (tail -c 500 /tmp/model.log; exit 1)
+          docker exec editorial ollama pull qwen3:8b > /tmp/model.log 2>&1 || (tail -c 500 /tmp/model.log; exit 1)
       - name: Read and filter sources
         run: python3 -u weekly.py collect
       - name: Generate and validate summaries

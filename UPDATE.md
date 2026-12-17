@@ -1,6 +1,6 @@
 # ChipBrief weekly edition
 
-GitHub Actions runs weekly.yml on Mondays at 01:00 UTC (09:00 in Shanghai). It fetches seven industry sites, considers items dated within the last ten days, and selects up to one new article per topic. The read-only job runs Qwen2.5 3B in Ollama on a temporary runner. It requires no API key or local computer. Summaries are machine-generated and can contain errors. Check the linked articles for exact specifications.
+GitHub Actions runs weekly.yml on Mondays at 01:00 UTC (09:00 in Shanghai). It fetches seven industry sites, considers items dated within the last ten days, and selects up to one new article per topic. The read-only job runs Qwen3 8B in Ollama on a temporary runner. It requires no API key or local computer. Summaries are machine-generated and can contain errors. Check the linked articles for exact specifications.
 
 To preview an edition, open Actions → ChipBrief weekly → Run workflow with publishing unchecked. Download the edition artifact and review news.json. Select publishing to run a fresh collection and deploy. Publication changes only docs/news.json, retains older entries, and requests a Pages build when the live data differs. Check the workflow logs for unavailable sources and skipped translations.
 

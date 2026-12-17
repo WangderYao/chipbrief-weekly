@@ -2,8 +2,8 @@ import urllib.request as http, json
 def model(prompt):
     keys=['headline','lead','detail','context']
     schema=dict(type='object',required=keys,properties={k:dict(type='string') for k in keys})
-    data=dict(model="qwen2.5:3b",stream=False,format=schema,prompt=prompt,options=dict(temperature=0,num_ctx=3072,num_predict=480))
-    raw=json.load(http.urlopen("http://127.0.0.1:11434/api/generate",json.dumps(data).encode(),timeout=260))["response"]
+    data=dict(model="qwen3:8b",think=False,stream=False,format=schema,prompt=prompt,options=dict(temperature=0,num_ctx=3072,num_predict=480))
+    raw=json.load(http.urlopen("http://127.0.0.1:11434/api/generate",json.dumps(data).encode(),timeout=400))["response"]
     result=json.loads(raw)
     return [result[k].strip() for k in keys]
 import sys
@@ -96,7 +96,7 @@ def summarize(n):
     if any(v.upper().strip('.')!='OK' for v in review):
         raise ValueError('Unconfirmed claim')
     def translate(lang):
-        return model('Translate each of these four English strings into '+lang+'. Use idiomatic technical journalism. Keep company names, numbers, units and plans unchanged. For German use Silizium for silicon, Fertigung for manufacturing and Werk for a factory. Return JSON with the same keys. Only translate the values. '+json.dumps(dict(zip(['headline','lead','detail','context'],en))))
+        return model('Translate each of these four English strings into '+lang+'. Use idiomatic technical journalism. Glossary for Chinese: chiplet = 芯粒, die-to-die interface = 裸片间接口, multi-die architecture = 多裸片架构, packaging = 封装, silicon carbide = 碳化硅. German: Chiplet, Die-to-Die-Schnittstelle, Multi-Die-Architektur, Packaging, Siliziumkarbid, Leistungshalbleiter. Use only the requested target language. Keep company names, numbers, units and plans unchanged. For German use Silizium for silicon, Fertigung for manufacturing and Werk for a factory. Return JSON with the same keys. Only translate the values. '+json.dumps(dict(zip(['headline','lead','detail','context'],en))))
     copy=[translate('Simplified Chinese 中文'),en,translate('German (Deutsch)')]
     print('Generated headlines:',[x[0][:100] for x in copy])
     for row in copy:
@@ -107,6 +107,8 @@ def summarize(n):
     assert re.search(r'\b(the|and|for|in|of|to)\b',' '.join(copy[1]),re.I)
     assert re.search(r'\b(der|die|das|von|und|für|im|mit|den|dem)\b',' '.join(copy[2]),re.I)
     assert not re.search('[一-鿿]',str(copy[1:]))
+    if re.search('芯片lets|芯粒lets|多晶片芯片|Schlafarchitektur|Schlafchiplet|Interfázien|Verbindungsverbindung',str(copy),re.I):
+        raise ValueError('Invalid technical translation')
     # Reject invented numerical claims, allowing decimal localization.
     def figures(text):
         return set(re.findall(r'\d+',text))
