@@ -1,5 +1,61 @@
 [
   {
+    "url": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-x-fab-151226.shtml",
+    "date": "2026-12-15",
+    "cat": 2,
+    "source": "Semiconductor Today",
+    "copy": [
+      [
+        "Navitas、X-FAB 扩大SiC合作伙伴关系",
+        "Navitas半导体和X-FAB硅晶圆制造公司扩大了他们的合作关系，以提高美国的SiC生产，为AI基础设施提供支持。",
+        "X-FAB将在其德克萨斯设施中投资高达1亿美元用于Navitas的GeneSiC技术，到2030年增加产能。",
+        "Navitas和X-FAB旨在通过增强的美国制造能力满足日益增长的AI基础设施和高功率市场的需求。"
+      ],
+      [
+        "Navitas, X-FAB Expand SiC Partnership",
+        "Navitas Semiconductor and X-FAB Silicon Foundries have expanded their partnership to boost US-based SiC manufacturing for AI infrastructure.",
+        "X-FAB will invest up to $100m in Navitas' GeneSiC technology at its Texas facility, increasing capacity by 2030.",
+        "Navitas and X-FAB aim to meet growing demand in AI infrastructure and high-power markets with enhanced US manufacturing capabilities."
+      ],
+      [
+        "Navitas und X-FAB erweitern ihre Partnerschaft für SiC-Partnerschaft",
+        "Navitas Semikonduktoren und X-FAB Silicon Foundries haben ihre Partnerschaft aufbauen, um die US-Basismodulierung für AI-Infrastruktur zu verstärken.",
+        "X-FAB wird bis zu 100 Millionen Dollar in Navitas' GeneSiC-Technologie investieren, die bei ihrem Texas-Lagerhallen-Investments steigt, um die Kapazität im Jahr 2030 zu erhöhen.",
+        "Navitas und X-FAB möchten mit verstärkten US-Basismodulierungsmöglichkeiten den wachsenden Bedarf in AI-Infrastruktur und Hochleistungsmärkte erfüllen."
+      ]
+    ],
+    "art": 1,
+    "id": "news-40ec5b8c507176"
+  },
+  {
+    "url": "https://advancedpackaging.news/article/126190/UMC_and_Silicon_Box_target_AI_packaging",
+    "date": "2026-12-16",
+    "cat": 3,
+    "source": "Advanced Packaging News",
+    "copy": [
+      [
+        "UMC、硅盒合作开发AI封装解决方案",
+        "UMC和硅盒正在合作开发先进的芯粒封装解决方案。",
+        "他们展示了将面板级互连器与硅桥和深槽电容器技术集成，用于高密度应用。",
+        "该合作伙伴关系旨在解决下一代AI基础设施和HPC产品制造限制。"
+      ],
+      [
+        "UMC, Silicon Box Partner on AI Packaging",
+        "UMC and Silicon Box are collaborating to develop advanced chiplet packaging solutions.",
+        "They demonstrated integration of panel-scale interposers with silicon bridge and deep trench capacitor technologies for high-density applications.",
+        "The partnership aims to address manufacturing constraints in next-gen AI infrastructure and HPC products."
+      ],
+      [
+        "UMC und Silicon Box kooperieren an der Entwicklung avancierter Chiplet-Paketlösungen",
+        "UMC und Silicon Box kooperieren, um fortgeschrittene Chiplet-Paketlösungen zu entwickeln.",
+        "Sie haben integriert panel-skalare Interposer mit silikonbrücken- und tiefenfurchendes Kapazitätenstechnologien für hochleistende Anwendungen gezeigt.",
+        "Die Kooperation zielt darauf ab, die Herstellungsbeschränkungen in der nächsten Generation von AI-Infrastruktur und HPC-Fertigkeiten zu beheben."
+      ]
+    ],
+    "art": 4,
+    "id": "news-a577bfb9e912c8"
+  },
+  {
     "id": "vw-lambda",
     "date": "2026-12-11",
     "cat": 1,
