@@ -3,6 +3,14 @@
 *{box-sizing:border-box}body{margin:0;color:#121e33;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",Arial,sans-serif}header{border-bottom:1px solid #e4e8ee}header>div,main,footer{width:min(1050px,90%);margin:auto}header>div,.brand,nav,.bar,.meta,.langs{display:flex;align-items:center}header>div{height:80px;gap:22px}.brand{font-size:24px;font-weight:800;letter-spacing:-.8px;gap:10px;margin-right:auto}.brand span{font-size:18px;letter-spacing:1px;border-left:1px solid #d7dce6;padding-left:14px;margin-left:5px}a{color:inherit;text-decoration:none}button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0;font-size:14px}button:hover,a:hover h2,.back:hover{color:#155de1}.langs{background:#f1f4f8;padding:4px;border-radius:9px}.langs button{padding:4px 11px;border-radius:6px;font-weight:550;color:#526078}.langs .on{background:white;box-shadow:0 1px 4px #18345c22;color:#1259dc}.bar{justify-content:space-between;gap:14px;margin:43px 0 23px}h1{font-size:34px;line-height:1.35;margin:0;letter-spacing:-.5px}.bar span{color:#647188;font-size:14px;display:flex;align-items:center;gap:8px}nav{gap:30px;border-bottom:1px solid #dae0e9;flex-wrap:wrap}nav button{font-size:16px;font-weight:550;color:#546278;padding-bottom:13px;border-bottom:3px solid transparent}nav .on{border-color:#1760e8;color:#155de1}.row{display:flex;align-items:center;padding:26px 0;border-bottom:1px solid #e2e7ef;gap:30px}.row img{width:224px;aspect-ratio:1.65;object-fit:cover;border-radius:10px}.meta{gap:11px;color:#647188;font-size:14px;flex-wrap:wrap}.meta b{font-weight:600;color:#115ddd;background:#eff5ff;border-radius:5px;font-size:13px;padding:2px 9px}.meta i{width:3px;height:3px;border-radius:50%;background:#8994a5}h2{font-size:22px;line-height:1.42;margin:9px 0 6px}p{margin:0;color:#526078}.row p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}article{max-width:760px;margin:40px auto 100px}article h1{margin:23px 0}article p{font-size:18px;line-height:1.95;margin:22px 0;color:#293850}article img{width:100%;max-height:320px;object-fit:cover;border-radius:12px}.back{display:inline-block;color:#586a87;margin-bottom:36px}.source{display:inline-block;background:#155de1;color:white;padding:11px 20px;border-radius:8px}footer{padding:34px 0;color:#65738b;font-size:14px}input{width:100%;border:1px solid #d8e0eb;padding:10px 15px;margin:18px 0;border-radius:8px}button svg{display:block}
 @media(max-width:760px){.brand span{display:none}.brand{font-size:20px;gap:6px}.brand svg{width:28px}header>div{height:68px;gap:12px}.langs button{padding:4px 7px}.bar{margin:30px 0 20px;flex-wrap:wrap}h1{font-size:26px}nav{gap:8px 17px}nav button{font-size:14px}.row{gap:15px;align-items:start;padding:21px 0}.row img{width:27%;height:92px}.meta{font-size:12px;gap:5px}.meta b{font-size:12px;padding:2px 5px}h2{font-size:18px}.row p{font-size:15px}.bar span{font-size:13px}}
 @media(max-width:380px){header>div{gap:6px}.brand{font-size:17px}.langs button{padding:3px 5px}}
+
+.row img{display:block;flex:none;min-width:0;background:#eff3f9;transition:filter .2s}
+.row:hover img{filter:brightness(1.06)}
+article figure{margin:26px 0 30px}
+article figure img{display:block;width:100%;height:auto;max-height:min(70vh,600px);object-fit:contain;background:#f5f7fb}
+article figcaption{font-size:13px;color:#526078;margin:8px 0 0;text-align:center}
+article figcaption a{text-decoration:underline;text-underline-offset:3px}
+article figcaption a:hover{color:#155de1}
 </style>
 <header><div><a href="#" class="brand"><svg width="37" height="38" viewBox="0 0 40 40" fill="#165ce8"><path d="M1 12 20 2l19 10-19 10zM1 20l5-2.7L20 25l14-7.7 5 2.7-19 10zM1 28l5-2.7L20 33l14-7.7 5 2.7-19 10z"/></svg>ChipBrief<span>芯闻周刊</span></a><button id="search"><svg width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="M16 16l6 6"/></svg></button><div class="langs"></div></div></header>
 <main><input type=search hidden><section></section></main><footer></footer>
@@ -13,6 +21,23 @@ const $=s=>document.querySelector(s),q=$('input'),langs=['zh','en','de'],labels=
 ['Alle','Automobilchips','Siliziumkarbid','Packaging & Test','Aktuelles','Jeden Montag','Nachrichten durchsuchen','Zur Übersicht','Original lesen','Keine Treffer','Illustration']]
 let l=Math.max(0,langs.indexOf(localStorage.language)),cat=0,news=[]
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+function picture(n,title,full){
+ const p=n.photo, fallback=n.art+'.jpg', label=labels[l][10]
+ const has=p&&/^https:\/\//.test(p.src)&&/^https:\/\//.test(p.page)
+ const img='<img decoding="async" referrerpolicy="no-referrer" '+(full?'fetchpriority="high"':'loading="lazy"')+' alt="'+(has?title:label)+'" data-fallback="'+fallback+'" src="'+(has?esc(p.src):fallback)+'">'
+ if(!full)return img
+ const source=has?['配图来源','Image source','Bildquelle'][l]+' · <a href="'+esc(p.page)+'" target="_blank" rel="noopener noreferrer">'+esc(p.credit)+'</a>':label
+ return '<figure>'+img+'<figcaption>'+source+'</figcaption></figure>'
+}
+document.addEventListener('error',event=>{
+ const el=event.target
+ if(el.tagName!=='IMG'||!el.dataset.fallback)return
+ const backup=el.dataset.fallback
+ delete el.dataset.fallback
+ el.alt=labels[l][10]
+ if(el.closest('figure'))el.nextElementSibling.textContent=el.alt
+ if(el.getAttribute('src')!==backup)el.src=backup
+},true)
 function render(){
  const t=labels[l],a=news.find(n=>n.id===location.hash.slice(1)),locale=langs[l]
  document.documentElement.lang=locale;document.title=(a?a.copy[l][0]:t[4])+' · ChipBrief'
@@ -20,7 +45,7 @@ function render(){
  $('.langs').innerHTML=['中文','EN','DE'].map((x,i)=>'<button class="'+(i===l?'on':'')+'" onclick="l='+i+';localStorage.language=langs[l];render()">'+x+'</button>').join('')
  q.placeholder=t[6];$('#search').ariaLabel=t[6];$('footer').textContent='© ChipBrief · '+t[5]
  function story(n){
- let [title,lead,...body]=n.copy[l].map(esc),date=new Date(n.date+'T12:00:00Z').toLocaleDateString(locale,{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}),meta='<div class="meta"><b>'+t[n.cat]+'</b>'+esc(n.source)+'<i></i>'+date+'</div>',img='<img alt="'+t[10]+'" src="'+n.art+'.jpg">'
+ let [title,lead,...body]=n.copy[l].map(esc),date=new Date(n.date+'T12:00:00Z').toLocaleDateString(locale,{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}),meta='<div class="meta"><b>'+t[n.cat]+'</b>'+esc(n.source)+'<i></i>'+date+'</div>',img=picture(n,title,!!a)
  return a?'<article><a class="back" href="#">‹　'+t[7]+'</a>'+meta+'<h1>'+title+'</h1><p>'+lead+'</p>'+img+body.map(x=>'<p>'+x+'</p>').join('')+'<a class="source" target="_blank" rel="noopener noreferrer" href="'+esc(n.url)+'">'+t[8]+' · '+esc(n.source)+'</a></article>':'<a class="row" href="#'+n.id+'">'+img+'<div>'+meta+'<h2>'+title+'</h2><p>'+lead+'</p></div></a>'
  }
  if(a)q.hidden=true;else if(q.value)q.hidden=false

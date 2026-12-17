@@ -25,7 +25,12 @@
       ]
     ],
     "art": 4,
-    "id": "news-687856f4ae444c"
+    "id": "news-687856f4ae444c",
+    "photo": {
+      "src": "https://f001.backblazeb2.com/file/BIT-Magazine-Images/1797412260-shutterstock_2654547629.jpg",
+      "page": "https://siliconsemiconductor.net/article/126178/MIPI_explores_new_standard_for_chiplet_connectivity",
+      "credit": "Silicon Semiconductor / Shutterstock"
+    }
   },
   {
     "url": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-x-fab-151226.shtml",
@@ -53,7 +58,12 @@
       ]
     ],
     "art": 1,
-    "id": "news-40ec5b8c507176"
+    "id": "news-40ec5b8c507176",
+    "photo": {
+      "src": "https://www.xfab.com/fileadmin/_processed_/5/a/csm_X-FAB_Navitas_Partnership_e74b2708e8.jpg",
+      "page": "https://www.xfab.com/news/details/article/navitas-and-x-fab-announce-long-term-strategic-partnership-to-boost-us-domestic-sic-manufacturing",
+      "credit": "X-FAB"
+    }
   },
   {
     "url": "https://advancedpackaging.news/article/126190/UMC_and_Silicon_Box_target_AI_packaging",
@@ -81,7 +91,12 @@
       ]
     ],
     "art": 4,
-    "id": "news-a577bfb9e912c8"
+    "id": "news-a577bfb9e912c8",
+    "photo": {
+      "src": "https://irp.cdn-website.com/68ddebd6/dms3rep/multi/opt/UMC+and+Silicon+Box+collaborate+to+developholistic-+turnkey+AI+chip+and+chiplet+manufacturing+platform-1920w.jpg",
+      "page": "https://www.silicon-box.com/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution-for-ai-chip-integration/",
+      "credit": "Silicon Box"
+    }
   },
   {
     "id": "vw-lambda",
@@ -109,7 +124,12 @@
         "Volkswagen verweist auf die Arbeit mit Rivian an Architektur und Software sowie auf CARIZON mit Horizon Robotics in China. Wann die neuen Chips in Serienfahrzeuge kommen, bleibt offen."
       ]
     ],
-    "art": 0
+    "art": 0,
+    "photo": {
+      "src": "https://uploads.vw-mms.de/system/production/images/cws/089/294/images/fc0ef38b29a0795ca775d9f72566856e39924612/B2026CW00345_web_1600.jpg?1796982413",
+      "page": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911",
+      "credit": "Volkswagen Group"
+    }
   },
   {
     "id": "cumi-sic",
@@ -137,7 +157,12 @@
         "CUMI beantragt Förderung im indischen Programm ISM 2.0. Die Summe bezeichnet die geplante Investition. Bewilligung und tatsächliche Produktionsmenge stehen noch aus."
       ]
     ],
-    "art": 1
+    "art": 1,
+    "photo": {
+      "src": "https://f001.backblazeb2.com/file/BIT-Magazine-Images/1796920849-Screenshot_2026-12-10_at_16.34.32.jpg",
+      "page": "https://compoundsemiconductor.net/article/126117/CUMI_partners_with_Infineon_to_make_SiC_substrate_wafers",
+      "credit": "Compound Semiconductor"
+    }
   },
   {
     "id": "ha1210",
@@ -165,7 +190,12 @@
         "Die Messwerte helfen auch, Dies nach Leistung zu sortieren und zu kombinieren. Bei großen KI-Chips erschweren Verformungen und viele eng benachbarte Kontakte die Prüfung."
       ]
     ],
-    "art": 2
+    "art": 2,
+    "photo": {
+      "src": "https://f001.backblazeb2.com/file/BIT-Magazine-Images/1796895170-Advantest_HA1210.jpg",
+      "page": "https://siliconsemiconductor.net/article/126103/Advantest_introduces_die-level_prober_for_AI_chiplet_testing",
+      "credit": "Silicon Semiconductor"
+    }
   },
   {
     "id": "micron-lpddr6",
@@ -193,7 +223,12 @@
         "Partner können die Muster für künftige Plattformen prüfen. Aus den Messwerten für Microns Speicheraufbau lässt sich kein direkter Leistungsgewinn für eine komplette Fahrzeuganwendung ableiten."
       ]
     ],
-    "art": 3
+    "art": 3,
+    "photo": {
+      "src": "https://chippong.com/blog/micron-automotive-lpddr6-evaluation-samples/496fffde0390.jpg",
+      "page": "https://chippong.com/insights/micron-automotive-lpddr6-evaluation-samples/",
+      "credit": "Chippong"
+    }
   },
   {
     "id": "acir",
@@ -221,7 +256,12 @@
         "ACIR ergänzt bestehende Standards und erleichtert den frühen Abgleich. Die konkrete Kombination muss weiterhin unter Fahrzeugbedingungen getestet werden."
       ]
     ],
-    "art": 4
+    "art": 4,
+    "photo": {
+      "src": "https://drupal.imec-int.com/sites/default/files/2026-11/AECF%202026%20-%20coffee%20break-2.png",
+      "page": "https://www.imec-int.com/en/press/asra-and-imec-release-joint-architectural-requirements-interoperable-automotive-chiplets",
+      "credit": "imec"
+    }
   },
   {
     "id": "nexperia-750",
@@ -249,6 +289,11 @@
         "Das zusätzliche Gehäuse bietet Spielraum bei Platinenlayout und Kühlung. Für einen Effizienzvergleich sind Betriebstemperatur, Schaltfrequenz und Kühlkonzept entscheidend."
       ]
     ],
-    "art": 5
+    "art": 5,
+    "photo": {
+      "src": "https://www.semiconductor-today.com/news_items/2026/nov/2026-0001-NEX_097_PR-image-SiC-releases.jpg",
+      "page": "https://www.semiconductor-today.com/news_items/2026/nov/nexperia-111126.shtml",
+      "credit": "Semiconductor Today"
+    }
   }
 ]

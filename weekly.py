@@ -69,6 +69,31 @@ def collect(src):
         print('feed:',src,len(out))
         return out
     except Exception as e:print('unavailable',src,str(e)[:90]);return None
+def news_photo(soup, n):
+    # Accept only article-level media on the publisher's own domain or known image hosts.
+    host=urlparse(n['url']).hostname.removeprefix('www.')
+    allowed={host}
+    if host in ('advancedpackaging.news','siliconsemiconductor.net','compoundsemiconductor.net'):
+        allowed.update(['f001.backblazeb2.com','cdn.bitmagazine.net','images.unsplash.com'])
+    candidates=[m.get('content','') for m in soup.select('meta[property="og:image"],meta[name="twitter:image"],meta[property="og:image:secure_url"]')]
+    if host=='semiconductor-today.com':
+        candidates += [el.get('src','') for el in soup.select('img') if '/news_items/' in urljoin(n['url'],el.get('src',''))]
+    else:
+        candidates += [el.get('src','') for el in soup.select('article figure img,.entry-content figure img,main .post-thumbnail img')]
+    for raw in candidates:
+        src=urljoin(n['url'],raw.strip())
+        try:
+            u=urlparse(src)
+            if u.scheme!='https' or u.username or u.password or u.port or len(src)>1500:continue
+            if not any(u.hostname==d or u.hostname.endswith('.'+d) for d in allowed):continue
+            if not re.search(r'\.(jpg|jpeg|png|webp)$',u.path,re.I) and u.hostname!='images.unsplash.com':continue
+            if re.search(r'logo|banner|avatar|dvertis|placeholder|default|sponsor|sprite|favicon|tracking|social.share|no.image|book-this-space|newsletter|[0-9]{2,4}x(?:60|90|100)\.',u.path,re.I):continue
+            if any(x.get('photo',{}).get('src')==src for x in archive):continue
+            credit=n['source']+(' / Shutterstock' if 'shutterstock' in src.lower() else '')
+            return dict(src=src,page=n['url'],credit=credit)
+        except (TypeError,ValueError,AttributeError):
+            continue
+
 def article(n):
     try:
         soup=BeautifulSoup(get(n['url']),'html.parser')
@@ -81,6 +106,8 @@ def article(n):
         paragraphs=[p.get_text(' ',strip=True) for p in body.select('p')]
         txt=' '.join(p for p in paragraphs if len(p)>65 and not re.search(r'cookies|newsletter|privacy policy|sign up|all rights reserved|subscribe',p,re.I))[:3100]
         if len(txt)<320 or (n['cat']==1 and not re.search(r'\b(chip|semiconductor|MCU|SoC|processor|MOSFET|controller|transistor|IGBT|power module|microcontroller)s?\b',txt,re.I)):return
+        photo=news_photo(soup,n)
+        if photo:n['photo']=photo
         n['text']=txt
         return n
     except Exception as e:print('skip:',n['url'],str(e)[:90])
