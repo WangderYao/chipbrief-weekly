@@ -48,6 +48,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+      - name: Record the previous edition
+        run: git show HEAD:docs/news.json > "$RUNNER_TEMP/previous.json"
       - uses: actions/download-artifact@v4
         with:
           name: edition
@@ -71,3 +73,11 @@ jobs:
           fi
         env:
           GH_TOKEN: ${{ github.token }}
+
+      - name: Email the trilingual digest after live verification
+        if: github.event_name == 'schedule'
+        env:
+          FROM_ADDRESS: ${{ secrets.CHIPBRIEF_FROM }}
+          TO_ADDRESS: ${{ secrets.CHIPBRIEF_TO }}
+          SMTP_KEY: ${{ secrets.CHIPBRIEF_SMTP_KEY }}
+        run: python3 digest.py "$RUNNER_TEMP/previous.json" docs/news.json
