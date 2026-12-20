@@ -1,0 +1,41 @@
+name: ChipBrief email test
+on:
+  workflow_dispatch:
+    inputs:
+      send:
+        description: Send one test digest to the configured recipient
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.ref == 'refs/heads/main' && inputs.send && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Send one test message
+        env:
+          FROM_ADDRESS: ${{ secrets.CHIPBRIEF_FROM }}
+          TO_ADDRESS: ${{ secrets.CHIPBRIEF_TO }}
+          SMTP_KEY: ${{ secrets.CHIPBRIEF_SMTP_KEY }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          from datetime import datetime, timezone, timedelta
+          import digest
+          if not all(os.environ.get(k,'').strip() for k in ('FROM_ADDRESS','TO_ADDRESS','SMTP_KEY')):
+              sys.exit('Missing email configuration')
+          articles=sorted(json.loads(Path('docs/news.json').read_text()), key=lambda x:x['date'], reverse=True)[:3]
+          msg=digest.compose([],articles,datetime.now(timezone(timedelta(hours=8))).date())
+          msg.replace_header('Subject','【测试】芯闻周刊 ChipBrief | 近期报道三语简报')
+          msg.set_content('测试邮件 · Test message · Testnachricht\n\n'+msg.get_content(),charset='utf-8')
+          try:
+              digest.deliver(msg)
+          except Exception as error:
+              sys.exit('SMTP error: '+type(error).__name__+' '+str(getattr(error,'smtp_code','')))
+          PY
