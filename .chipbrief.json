@@ -7,7 +7,7 @@
   ],
   "delivery": {
     "1": "accepted",
-    "2": "sending"
+    "2": "accepted"
   },
   "complete": false
 }
