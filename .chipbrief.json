@@ -5,6 +5,8 @@
     "news-7e7de38676173e",
     "news-b93c20a408f625"
   ],
-  "delivery": {},
+  "delivery": {
+    "1": "sending"
+  },
   "complete": false
 }
