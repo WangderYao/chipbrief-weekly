@@ -79,5 +79,6 @@ jobs:
         env:
           FROM_ADDRESS: ${{ secrets.CHIPBRIEF_FROM }}
           TO_ADDRESS: ${{ secrets.CHIPBRIEF_TO }}
+          TO_ADDRESS_2: ${{ secrets.CHIPBRIEF_TO_2 }}
           SMTP_KEY: ${{ secrets.CHIPBRIEF_SMTP_KEY }}
         run: python3 digest.py "$RUNNER_TEMP/previous.json" docs/news.json

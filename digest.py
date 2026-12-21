@@ -1,4 +1,5 @@
 """Deliver only newly published ChipBrief entries. Keep all addresses out of logs."""
+from copy import deepcopy
 import json
 import os
 import smtplib
@@ -39,14 +40,27 @@ def deliver(msg):
         print('::warning::Mail is not configured. Website publication is unaffected.')
         return
     host = SERVERS[sender.rsplit('@',1)[-1].lower()]
-    msg['From'] = sender
-    msg['To'] = to
-    msg['Date'] = formatdate(localtime=False)
-    msg['Message-ID'] = '<chipbrief.'+os.environ['GITHUB_RUN_ID']+'@'+sender.split('@')[-1]+'>'
-    with smtplib.SMTP_SSL(host,465,context=ssl.create_default_context(),timeout=40) as client:
-        client.login(sender,password)
-        client.send_message(msg,from_addr=sender,to_addrs=[to])
-    print('Digest accepted by SMTP server.')
+    second = os.getenv('TO_ADDRESS_2', '').strip()
+    recipients = [to]
+    if second and second.casefold() != to.casefold():
+        recipients.append(second)
+    failures = []
+    for number, address in enumerate(recipients, 1):
+        private = deepcopy(msg)
+        private['From'] = sender
+        private['To'] = address
+        private['Date'] = formatdate(localtime=False)
+        private['Message-ID'] = f"<chipbrief.{os.environ['GITHUB_RUN_ID']}.{number}@{sender.split('@')[-1]}>"
+        try:
+            with smtplib.SMTP_SSL(host,465,context=ssl.create_default_context(),timeout=40) as client:
+                client.login(sender,password)
+                client.send_message(private,from_addr=sender,to_addrs=[address])
+            print(f'Digest accepted for recipient {number}.')
+        except (OSError, smtplib.SMTPException) as error:
+            failures.append(number)
+            print(f'::error::Recipient {number}: {type(error).__name__}')
+    if failures:
+        raise RuntimeError('Incomplete digest delivery')
 
 if __name__=='__main__':
     previous,current=[json.loads(Path(p).read_text(encoding='utf-8')) for p in sys.argv[1:3]]
