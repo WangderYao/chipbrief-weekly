@@ -6,7 +6,8 @@
     "news-b93c20a408f625"
   ],
   "delivery": {
-    "1": "accepted"
+    "1": "accepted",
+    "2": "sending"
   },
   "complete": false
 }
