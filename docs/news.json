@@ -1,5 +1,104 @@
 [
   {
+    "url": "https://m.gasgoo.com/news/70481423.html",
+    "date": "2026-12-18",
+    "cat": 1,
+    "source": "Gasgoo",
+    "photo": {
+      "src": "https://imagecn.gasgoo.com/moblogo/News/UEditor/image/20261218/6393318437118527744373054.png",
+      "page": "https://m.gasgoo.com/news/70481423.html",
+      "credit": "Horizon Robotics / Gasgoo"
+    },
+    "id": "news-ecf656319a30da",
+    "art": 0,
+    "copy": [
+      [
+        "地平线披露车规芯片累计出货超过 1700 万套",
+        "地平线称，2026 年已交付超过 500 万颗车规芯片，并公布征程 6 系列的车型定点进展。",
+        "12 月 18 日，地平线创始人兼 CEO 余凯在技术生态大会上介绍，征程 6M 已获超过 100 款车型定点，征程 6H 获超过 30 款车型定点。",
+        "车型定点表示车企为项目选定了芯片方案。实际交付规模还取决于量产进度和车型销量，不能直接把定点量计入出货。"
+      ],
+      [
+        "Horizon Robotics reports over 17 million automotive chip sets shipped",
+        "Horizon says it delivered more than 5 million automotive chips in 2026 to date and detailed vehicle programs using its Journey 6 family.",
+        "At the company’s December 18 technology conference, CEO Yu Kai said automakers had selected the Journey 6M for more than 100 vehicle models and the 6H for over 30.",
+        "A design win means a manufacturer has selected a solution for a program. Actual shipments depend on the production schedule and vehicle sales."
+      ],
+      [
+        "Horizon meldet über 17 Millionen ausgelieferte Chipsätze für Fahrzeuge",
+        "Horizon hat nach eigenen Angaben 2026 bislang mehr als fünf Millionen Fahrzeugchips ausgeliefert und neue Zahlen zur Baureihe Journey 6 vorgelegt.",
+        "Auf der Technologiekonferenz am 18. Dezember erklärte Firmenchef Yu Kai, dass Hersteller den Journey 6M für über 100 Fahrzeugmodelle und den 6H für mehr als 30 ausgewählt haben.",
+        "Wie viele Chips tatsächlich ausgeliefert werden, hängt vom Serienanlauf und vom Absatz der jeweiligen Fahrzeuge ab."
+      ]
+    ]
+  },
+  {
+    "url": "https://www.eenewseurope.com/en/micron-and-wolfspeed-strike-600m-sic-deal-for-ai-packaging/",
+    "date": "2026-12-18",
+    "cat": 2,
+    "source": "eeNews Europe",
+    "photo": {
+      "src": "https://cdn.eenewseurope.com/wp-content/uploads/2026/12/Asma-eeNews-345.png",
+      "page": "https://www.eenewseurope.com/en/micron-and-wolfspeed-strike-600m-sic-deal-for-ai-packaging/",
+      "credit": "eeNews Europe"
+    },
+    "id": "news-7e7de38676173e",
+    "art": 1,
+    "copy": [
+      [
+        "美光与 Wolfspeed 合作开发用于先进封装散热的 300 毫米碳化硅方案",
+        "双方将研究如何利用碳化硅缓解 AI 数据中心高功率芯片的封装散热难题。",
+        "双方公布的多年合作计划将 300 毫米碳化硅技术用于先进封装，并计划在美国合作开发氮化镓功率半导体。",
+        "美光还计划租用 Wolfspeed 纽约州莫霍克谷工厂的部分洁净室，加快存储器先进封装开发和送样。项目仍处于开发阶段。"
+      ],
+      [
+        "Micron and Wolfspeed explore 300 mm SiC for advanced packaging",
+        "The partners aim to improve heat management in high-power chip packages for AI data centers.",
+        "Their multiyear collaboration focuses on 300 mm silicon carbide technology for advanced packaging. They also plan to develop gallium nitride power semiconductors in the US.",
+        "Micron plans to lease cleanroom space at Wolfspeed’s Mohawk Valley facility in New York for memory packaging development and sampling. The technology is still under development."
+      ],
+      [
+        "Micron und Wolfspeed entwickeln 300-mm-SiC-Technik für das Packaging",
+        "Die Partner wollen die Wärmeabfuhr bei leistungsstarken Chips für KI-Rechenzentren verbessern.",
+        "Die mehrjährige Zusammenarbeit umfasst Siliziumkarbid auf 300-mm-Wafern für das Advanced Packaging. In den USA wollen die Unternehmen auch Leistungshalbleiter aus Galliumnitrid entwickeln.",
+        "Micron will Reinraumflächen in Wolfspeeds Werk im Mohawk Valley im US-Bundesstaat New York mieten, um Speichergehäuse zu entwickeln und Muster zu fertigen."
+      ]
+    ]
+  },
+  {
+    "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
+    "date": "2026-12-18",
+    "cat": 3,
+    "source": "Semiconductor Engineering",
+    "photo": {
+      "src": "https://semiengineering.com/wp-content/uploads/2019/03/iStock-512892492-blocks.jpg",
+      "page": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
+      "credit": "Semiconductor Engineering"
+    },
+    "id": "news-b93c20a408f625",
+    "art": 4,
+    "copy": [
+      [
+        "UCLA 与 imec 研究如何通过调整焊盘位置提高芯粒键合良率",
+        "研究团队把静电放电、裸片边缘缺陷和机械应力纳入模型，评估混合键合时不同位置的失效风险。",
+        "在三维堆叠设计中，芯粒之间的连接位置既要满足布线距离约束，也要考虑局部键合风险。团队据此识别高风险区域，再优化输入输出引脚分配。",
+        "在一个示例系统中，相比随机分配凸点，模型估算的良率最多提高 19.9 个百分点。这一结果尚不能代表量产线的实际改善幅度。"
+      ],
+      [
+        "UCLA and imec study pad placement for hybrid bonding",
+        "Researchers modeled electrostatic discharge, die-edge defects and mechanical stress to estimate where bonds between chiplets are most likely to fail.",
+        "In a 3D stack, connections must meet routing distance limits. The proposed method identifies high-risk regions and adjusts I/O assignments within those limits.",
+        "In an example system, modeled yield improved by up to 19.9 percentage points compared with random bump assignment. The study does not establish the gain on a production line."
+      ],
+      [
+        "UCLA und imec untersuchen die Kontaktplatzierung beim Hybridbonden",
+        "Das Forschungsteam modellierte elektrostatische Entladungen, Defekte am Chiprand und mechanische Spannungen, um das Ausfallrisiko einzelner Kontakte abzuschätzen.",
+        "Bei gestapelten Chiplets ist die Länge der Verbindungen begrenzt. Das Verfahren identifiziert besonders gefährdete Bereiche und passt die Zuordnung der Ein- und Ausgänge innerhalb dieser Grenzen an.",
+        "Im Beispielsystem stieg die berechnete Ausbeute gegenüber einer zufälligen Zuordnung der Kontaktpunkte um bis zu 19,9 Prozentpunkte. Der Effekt in der Serienfertigung bleibt offen."
+      ]
+    ]
+  },
+  {
     "url": "https://siliconsemiconductor.net/article/126178/MIPI_explores_new_standard_for_chiplet_connectivity",
     "date": "2026-12-16",
     "cat": 3,

@@ -6,19 +6,40 @@ on:
         description: Publish validated news
         type: boolean
         default: false
+      recover:
+        description: Publish the weekly issue and send only outstanding emails
+        type: boolean
+        default: false
   schedule:
     - cron: '0 1 * * 1'
+    - cron: '23 1 * * 1'
+    - cron: '47 2 * * 1'
+    - cron: '17 5 * * 1'
 permissions:
   contents: read
 concurrency: chipbrief-weekly
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      action: ${{ steps.plan.outputs.action }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - id: plan
+        run: python3 edition.py gate "${{ github.event_name == 'schedule' || inputs.recover }}"
   prepare:
+    needs: gate
+    if: needs.gate.outputs.action == 'prepare'
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+          ref: main
       - run: pip install beautifulsoup4==4.13.4
       - name: Start the local inference server
         run: |
@@ -40,28 +61,40 @@ jobs:
           path: docs/news.json
           retention-days: 7
   publish:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.publish)
-    needs: prepare
+    needs: [gate, prepare]
+    if: >-
+      always() && !cancelled() && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || inputs.recover || inputs.publish) &&
+      needs.gate.result == 'success' &&
+      (needs.gate.outputs.action == 'resume' || needs.prepare.result == 'success')
     permissions:
       contents: write
       pages: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - name: Record the previous edition
-        run: git show HEAD:docs/news.json > "$RUNNER_TEMP/previous.json"
+        with:
+          ref: main
       - uses: actions/download-artifact@v4
+        if: needs.gate.outputs.action == 'prepare'
         with:
           name: edition
           path: docs
-      - run: |
+      - name: Publish and verify the public news feed
+        run: |
           node check.cjs
-          if ! git diff --quiet -- docs/news.json; then
-            git config user.name github-actions[bot]
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [[ "${{ needs.gate.outputs.action }}" == "prepare" ]]; then
+            if [[ "${{ github.event_name == 'schedule' || inputs.recover }}" == "true" ]]; then
+              python3 edition.py stage
+              git add .chipbrief.json
+            fi
             git add docs/news.json
-            git commit -m "Publish weekly semiconductor news"
-            git push
+            if ! git diff --cached --quiet; then
+              git commit -m "Publish weekly semiconductor news"
+              git push origin HEAD:main
+            fi
           fi
           if ! curl -fsS --max-time 25 https://wangderyao.github.io/chipbrief-weekly/news.json | cmp - docs/news.json; then
             gh api -X POST repos/WangderYao/chipbrief-weekly/pages/builds
@@ -75,10 +108,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
 
       - name: Email the trilingual digest after live verification
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.recover
         env:
           FROM_ADDRESS: ${{ secrets.CHIPBRIEF_FROM }}
           TO_ADDRESS: ${{ secrets.CHIPBRIEF_TO }}
           TO_ADDRESS_2: ${{ secrets.CHIPBRIEF_TO_2 }}
           SMTP_KEY: ${{ secrets.CHIPBRIEF_SMTP_KEY }}
-        run: python3 digest.py "$RUNNER_TEMP/previous.json" docs/news.json
+        run: python3 edition.py send

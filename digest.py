@@ -32,7 +32,7 @@ def compose(previous, current, date):
     msg.set_content('\n\n'.join(sections), charset='utf-8')
     return msg
 
-def deliver(msg):
+def deliver(msg, progress=None):
     sender = os.environ['FROM_ADDRESS'].strip()
     to = os.environ['TO_ADDRESS'].strip()
     password = os.environ['SMTP_KEY'].strip()
@@ -46,6 +46,9 @@ def deliver(msg):
         recipients.append(second)
     failures = []
     for number, address in enumerate(recipients, 1):
+        if progress and progress(number) in ('accepted','sending'):
+            print(f'Skipping recipient {number}: accepted or pending confirmation')
+            continue
         private = deepcopy(msg)
         private['From'] = sender
         private['To'] = address
@@ -54,7 +57,13 @@ def deliver(msg):
         try:
             with smtplib.SMTP_SSL(host,465,context=ssl.create_default_context(),timeout=40) as client:
                 client.login(sender,password)
-                client.send_message(private,from_addr=sender,to_addrs=[address])
+                if progress:progress(number,'sending')
+                try:
+                    client.send_message(private,from_addr=sender,to_addrs=[address])
+                except (smtplib.SMTPRecipientsRefused,smtplib.SMTPSenderRefused,smtplib.SMTPDataError):
+                    if progress:progress(number,'rejected')
+                    raise
+                if progress:progress(number,'accepted')
             print(f'Digest accepted for recipient {number}.')
         except (OSError, smtplib.SMTPException) as error:
             failures.append(number)
